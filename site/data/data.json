@@ -1,7 +1,7 @@
 {
  "titre": "Formations Jeune Juge / Jeune Arbitre UNSS",
  "sousTitre": "Académie de Nantes",
- "maj": "2026-11-17",
+ "maj": "2026-11-26",
  "etapes": [
   {
    "cle": "decouvrir",
@@ -2725,7 +2725,20 @@
    "id": "danse-hip-hop",
    "nom": "Danse hip-hop",
    "actif": false,
-   "decouvrir": [],
+   "decouvrir": [
+    {
+     "titre": "Diaporama (Google Slides)",
+     "type": "slides",
+     "url": "https://docs.google.com/presentation/d/e/2PACX-1vSZ537iYRxV8Ww55CknHEPkP-qnZttI5_9BnROCmBfxb7EI7B43R5jHbRKoFjcCmA/pubembed?start=false&loop=false&delayms=3000",
+     "groupe": "Jeune Juge"
+    },
+    {
+     "titre": "Diaporama (Google Slides)",
+     "type": "slides",
+     "url": "https://docs.google.com/presentation/d/e/2PACX-1vSbwhDQkMijG6NT_IbwRKHMSUXFVRIzE-Ml1kGIOcpsiEFLcP5zswULf9W2rJL3Ww/pubembed?start=false&loop=false&delayms=3000",
+     "groupe": "Jeune DJ"
+    }
+   ],
    "regles": [],
    "analyse": [],
    "construction": [],
