@@ -2724,7 +2724,7 @@
   {
    "id": "danse-hip-hop",
    "nom": "Danse hip-hop",
-   "actif": false,
+   "actif": true,
    "decouvrir": [
     {
      "titre": "Diaporama (Google Slides)",
@@ -2743,7 +2743,7 @@
    "analyse": [],
    "construction": [],
    "certification": [],
-   "icone": "CA3-danse",
+   "icone": "assets/televerse/icone-danse-hip-hop-mwxheoe7.webp",
    "videos": []
   },
   {
