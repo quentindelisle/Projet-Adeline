@@ -1112,32 +1112,32 @@
    ],
    "regles": [
     {
-     "titre": "MISSION 1 / 6",
+     "titre": "Préparer le terrain",
      "url": "https://docs.google.com/document/d/e/2PACX-1vTDwlklQRHpWmJgsgtSWQf1Vl5fV_JEZOJDQ8-u4eYGLio8ROJRwN3FIOyWXHzJVw/pub?embedded=true",
      "type": "doc"
     },
     {
-     "titre": "MISSION 3 / 6",
-     "url": "https://docs.google.com/document/d/e/2PACX-1vT2vI-DrlancNQ5l1UXS4oo78VuTFGL21haY1vK37FRdfPNshLdx--3RrEXNRR4rA/pub?embedded=true",
-     "type": "doc"
-    },
-    {
-     "titre": "MISSION 2 / 6",
+     "titre": "Préparer le règlement et les documents de jeu",
      "url": "https://docs.google.com/document/d/e/2PACX-1vTDhyaeKm_7voLqeuRJY6_K6cyWCD2fJg9aa0UdrcLMoW-PIHtIDLqJaOJe_5I4jQ/pub?embedded=true",
      "type": "doc"
     },
     {
-     "titre": "MISSION 4 / 6",
+     "titre": "Donner les départs",
+     "url": "https://docs.google.com/document/d/e/2PACX-1vT2vI-DrlancNQ5l1UXS4oo78VuTFGL21haY1vK37FRdfPNshLdx--3RrEXNRR4rA/pub?embedded=true",
+     "type": "doc"
+    },
+    {
+     "titre": "Accompagner une partie et réguler le jeu",
      "url": "https://docs.google.com/document/d/e/2PACX-1vS8Wrjll49eiRJiRPTSTiGPujkrmVAmiWi3IyZnsKxaRnNRKe3EvV_SuYnSnvX7hA/pub?embedded=true",
      "type": "doc"
     },
     {
-     "titre": "MISSION 5 / 6",
+     "titre": "Faire vérifier et enregistrer les scores",
      "url": "https://docs.google.com/document/d/e/2PACX-1vTjvFXRt1EHv0zm_D2JUjodfkbAlU5HNLGY_X_xCVj9W-yJSJzaxRaMdDc4rt2rJw/pub?embedded=true",
      "type": "doc"
     },
     {
-     "titre": "MISSION 6 / 6",
+     "titre": "Arbitrer",
      "url": "https://docs.google.com/document/d/e/2PACX-1vR1dpck54h4KB1anfRM0GxpjjAFtLaNqXl0AfgQImMO1DHFJs8PAQYfQ5G0ragzOQ/pub?embedded=true",
      "type": "doc"
     },
