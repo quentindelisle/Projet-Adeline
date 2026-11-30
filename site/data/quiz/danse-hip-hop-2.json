@@ -1,0 +1,509 @@
+{
+ "id": "danse-hip-hop-2",
+ "titre": "Quiz Jeune Juge Niveau 1",
+ "sousTitre": "Niveau 1 ",
+ "entete": "",
+ "sport": "danse-hip-hop",
+ "themes": [
+  {
+   "nom": "1",
+   "questions": [
+    {
+     "q": "Le jeune juge doit être objectif et impartial.",
+     "r": "valable",
+     "e": "C'est une exigence rappelée dans le livret."
+    }
+   ]
+  },
+  {
+   "nom": "2",
+   "questions": [
+    {
+     "q": "Le juge pénalité note sur sa fiche les passages réalisés par chaque crew et les pénalités.",
+     "r": "valable",
+     "e": "Il note les passages (crew complet, duo, solo) et entoure les abréviations des pénalités."
+    }
+   ]
+  },
+  {
+   "nom": "3",
+   "questions": [
+    {
+     "q": "Le crew qui répond doit proposer la même forme de groupement que le crew qui questionne.",
+     "r": "valable",
+     "e": "Sinon il perd le battle (non-respect d'un passage exigé)."
+    }
+   ]
+  },
+  {
+   "nom": "4",
+   "questions": [
+    {
+     "q": "Le juge principal reporte les points des critères dans le dernier tableau en bas de la fiche.",
+     "r": "valable",
+     "e": "Il reporte les points, enlève les pénalités puis entoure le vainqueur."
+    }
+   ]
+  },
+  {
+   "nom": "5",
+   "questions": [
+    {
+     "q": "Le juge pénalité lève le drapeau blanc et le drapeau rouge.",
+     "r": "faute",
+     "e": "Les drapeaux sont gérés par le juge chrono/drapeau."
+    }
+   ]
+  },
+  {
+   "nom": "6",
+   "questions": [
+    {
+     "q": "Un passage peut durer jusqu'à 1 minute.",
+     "r": "faute",
+     "e": "La durée maximale est de 45 secondes."
+    }
+   ]
+  },
+  {
+   "nom": "7",
+   "questions": [
+    {
+     "q": "Le juge principal ne cherche jamais à départager les deux équipes.",
+     "r": "faute",
+     "e": "Son objectif est de départager les deux équipes, quand cela est possible."
+    }
+   ]
+  },
+  {
+   "nom": "8",
+   "questions": [
+    {
+     "q": "Le juge chrono/drapeau agite le drapeau blanc entre 35 et 45 secondes.",
+     "r": "valable",
+     "e": "Il agite clairement le drapeau blanc de 35 à 45 secondes, sans discontinuer."
+    }
+   ]
+  },
+  {
+   "nom": "9",
+   "questions": [
+    {
+     "q": "Le jeune juge ne lève la main que s'il est vraiment prêt quand le jury professeur lui demande.",
+     "r": "valable",
+     "e": "Il lève la main quand le jury prof le demande, et seulement s'il est prêt."
+    }
+   ]
+  },
+  {
+   "nom": "10",
+   "questions": [
+    {
+     "q": "Les 4 critères de notation sont la maîtrise technique, la musicalité, la présence et les combinaisons.",
+     "r": "valable",
+     "e": "Ce sont les 4 critères de la fiche du juge."
+    }
+   ]
+  },
+  {
+   "nom": "11",
+   "questions": [
+    {
+     "q": "Le tee-shirt du jeune juge aux championnats nationaux est rouge.",
+     "r": "faute",
+     "e": "Il est de couleur verte."
+    }
+   ]
+  },
+  {
+   "nom": "12",
+   "questions": [
+    {
+     "q": "Les carrés R et F en bas de la fiche sont réservés aux professeurs.",
+     "r": "valable",
+     "e": "R évalue le résultat du battle et F le remplissage de la fiche du juge."
+    }
+   ]
+  },
+  {
+   "nom": "13",
+   "questions": [
+    {
+     "q": "Le juge principal compte 4 points possibles par passage.",
+     "r": "valable",
+     "e": "Il fait les totaux : 4 points possibles par passage (un par critère)."
+    }
+   ]
+  },
+  {
+   "nom": "14",
+   "questions": [
+    {
+     "q": "Le top rock et l'up rock sont des marqueurs du break debout.",
+     "r": "valable",
+     "e": "Les marqueurs du break debout sont le top rock et l'up rock."
+    }
+   ]
+  },
+  {
+   "nom": "15",
+   "questions": [
+    {
+     "q": "Le livret prévoit une équivalence fédérale en Danse Battle Hip Hop.",
+     "r": "faute",
+     "e": "Il n'y a pas d'équivalence fédérale en Danse Battle Hip Hop."
+    }
+   ]
+  },
+  {
+   "nom": "16",
+   "questions": [
+    {
+     "q": "Le juge chrono/drapeau enclenche le chronomètre dès qu'un danseur franchit sa ligne.",
+     "r": "valable",
+     "e": "Il l'arrête et le remet à 0 quand tous les danseurs sont retournés derrière leur ligne."
+    }
+   ]
+  },
+  {
+   "nom": "17",
+   "questions": [
+    {
+     "q": "Un crew est composé de 4, 5 ou 6 danseurs.",
+     "r": "valable",
+     "e": "Le livret précise qu'un crew compte 4, 5 ou 6 danseurs."
+    }
+   ]
+  },
+  {
+   "nom": "18",
+   "questions": [
+    {
+     "q": "Aux championnats de France, le jeune juge est évalué sur le rôle de juge pénalité.",
+     "r": "faute",
+     "e": "Il est évalué sur le rôle de juge principal uniquement."
+    }
+   ]
+  },
+  {
+   "nom": "19",
+   "questions": [
+    {
+     "q": "Le juge principal chronomètre les passages et lève les drapeaux.",
+     "r": "faute",
+     "e": "Cette mission appartient au juge chrono/drapeau."
+    }
+   ]
+  },
+  {
+   "nom": "20",
+   "questions": [
+    {
+     "q": "En battle Équipe Établissement, chaque crew réalise 4 passages.",
+     "r": "valable",
+     "e": "En Établissement, le battle se déroule en alternance avec 4 passages par équipe."
+    }
+   ]
+  },
+  {
+   "nom": "21",
+   "questions": [
+    {
+     "q": "Le juge chrono/drapeau remet le chronomètre à 0 dès que le premier danseur sort.",
+     "r": "faute",
+     "e": "Il le remet à 0 quand tous les danseurs sont retournés derrière leur ligne."
+    }
+   ]
+  },
+  {
+   "nom": "22",
+   "questions": [
+    {
+     "q": "Faire un geste insultant ou obscène envers l'adversaire entraîne une pénalité.",
+     "r": "valable",
+     "e": "La provocation obscène ou le geste insultant est une attitude irrespectueuse pénalisée."
+    }
+   ]
+  },
+  {
+   "nom": "23",
+   "questions": [
+    {
+     "q": "Le juge chrono/drapeau lève le drapeau rouge quand un passage dépasse 45 secondes.",
+     "r": "valable",
+     "e": "Au-delà de 45 secondes, le juge chrono/drapeau lève le drapeau rouge : c'est 1 point de pénalité."
+    }
+   ]
+  },
+  {
+   "nom": "24",
+   "questions": [
+    {
+     "q": "En battle Équipe Établissement, chaque crew réalise 6 passages.",
+     "r": "faute",
+     "e": "L'Établissement compte 4 passages ; 6 passages concernent l'Excellence."
+    }
+   ]
+  },
+  {
+   "nom": "25",
+   "questions": [
+    {
+     "q": "Les carrés R et F sont remplis par le juge principal.",
+     "r": "faute",
+     "e": "Ils sont réservés aux professeurs."
+    }
+   ]
+  },
+  {
+   "nom": "26",
+   "questions": [
+    {
+     "q": "Les crews peuvent repasser immédiatement sans attendre la réponse de l'adversaire.",
+     "r": "faute",
+     "e": "Le non-respect de l'alternance est une pénalité."
+    }
+   ]
+  },
+  {
+   "nom": "27",
+   "questions": [
+    {
+     "q": "Le jeune juge n'a pas besoin de connaître le règlement de l'activité.",
+     "r": "faute",
+     "e": "Connaître le règlement fait partie de ce que doit maîtriser le jeune juge."
+    }
+   ]
+  },
+  {
+   "nom": "28",
+   "questions": [
+    {
+     "q": "En battle Excellence, le 6e passage est un solo all style.",
+     "r": "valable",
+     "e": "Les 5 premiers passages sont imposés par style ; le 6e est un solo all style."
+    }
+   ]
+  },
+  {
+   "nom": "29",
+   "questions": [
+    {
+     "q": "Paces, pointing, wrist rolls, lock et clap sont des marqueurs du locking.",
+     "r": "valable",
+     "e": "Ce sont les marqueurs gestuels cités pour le locking."
+    }
+   ]
+  },
+  {
+   "nom": "30",
+   "questions": [
+    {
+     "q": "Aux championnats nationaux, le jeune juge est identifié par un tee-shirt vert.",
+     "r": "valable",
+     "e": "Le livret prévoit un tee-shirt de couleur verte pour le jeune juge."
+    }
+   ]
+  },
+  {
+   "nom": "31",
+   "questions": [
+    {
+     "q": "En battle Établissement, le dernier passage est un solo all style.",
+     "r": "faute",
+     "e": "Le solo all style n'existe qu'en Excellence."
+    }
+   ]
+  },
+  {
+   "nom": "32",
+   "questions": [
+    {
+     "q": "Le juge chrono/drapeau lève le drapeau rouge dès 35 secondes.",
+     "r": "faute",
+     "e": "À 35 secondes, on agite le drapeau blanc ; le drapeau rouge est levé au-delà de 45 secondes."
+    }
+   ]
+  },
+  {
+   "nom": "33",
+   "questions": [
+    {
+     "q": "À la fin de chaque alternance, le juge principal met une croix dans la case du crew le plus fort sur chacun des 4 critères.",
+     "r": "valable",
+     "e": "Après chaque alternance (crew A puis réponse du crew B), il détermine le crew le plus fort sur chaque critère."
+    }
+   ]
+  },
+  {
+   "nom": "34",
+   "questions": [
+    {
+     "q": "Les 4 niveaux de chaque critère sont bronze, argent, or et diamant.",
+     "r": "valable",
+     "e": "La fiche d'aide à la notation décrit les 4 niveaux de chaque critère."
+    }
+   ]
+  },
+  {
+   "nom": "35",
+   "questions": [
+    {
+     "q": "Un passage dure 45 secondes au maximum.",
+     "r": "valable",
+     "e": "La durée maximale de chaque passage est de 45 secondes."
+    }
+   ]
+  },
+  {
+   "nom": "36",
+   "questions": [
+    {
+     "q": "Un style est identifié quand on reconnaît ses marqueurs gestuels chez les danseurs du passage.",
+     "r": "valable",
+     "e": "Le règlement exige de reconnaître un ou plusieurs marqueurs du style pour tous les danseurs."
+    }
+   ]
+  },
+  {
+   "nom": "37",
+   "questions": [
+    {
+     "q": "Le premier crew qui ne respecte pas un passage exigé gagne le battle.",
+     "r": "faute",
+     "e": "Il perd le battle."
+    }
+   ]
+  },
+  {
+   "nom": "38",
+   "questions": [
+    {
+     "q": "En battle Excellence, chaque crew réalise 6 passages.",
+     "r": "valable",
+     "e": "En Excellence, 6 passages par équipe, de 45 secondes maximum chacun."
+    }
+   ]
+  },
+  {
+   "nom": "39",
+   "questions": [
+    {
+     "q": "Le waacking et le voguing sont deux styles différenciés dans les battles UNSS.",
+     "r": "faute",
+     "e": "Ils ne sont pas différenciés : ils sont dans la même catégorie."
+    }
+   ]
+  },
+  {
+   "nom": "40",
+   "questions": [
+    {
+     "q": "Le juge pénalité fait tourner la bouteille pour savoir quel crew commence.",
+     "r": "faute",
+     "e": "C'est le chronométreur qui le fait, si besoin."
+    }
+   ]
+  },
+  {
+   "nom": "41",
+   "questions": [
+    {
+     "q": "Le jeune juge lève la main même s'il n'est pas prêt, pour ne pas retarder le battle.",
+     "r": "faute",
+     "e": "Il ne lève la main que s'il est prêt."
+    }
+   ]
+  },
+  {
+   "nom": "42",
+   "questions": [
+    {
+     "q": "Le juge principal note le battle selon 3 critères.",
+     "r": "faute",
+     "e": "Il en note 4 : maîtrise technique, musicalité, présence et combinaisons."
+    }
+   ]
+  },
+  {
+   "nom": "43",
+   "questions": [
+    {
+     "q": "Le juge principal entoure le vainqueur en haut de la fiche.",
+     "r": "valable",
+     "e": "Après les totaux et les pénalités, il entoure le vainqueur en haut de page."
+    }
+   ]
+  },
+  {
+   "nom": "44",
+   "questions": [
+    {
+     "q": "S'il n'y a vraiment aucune différence sur un critère, le juge met sa croix sur la ligne du milieu.",
+     "r": "valable",
+     "e": "La croix au milieu entre G et D donne 1 point à chaque équipe."
+    }
+   ]
+  },
+  {
+   "nom": "45",
+   "questions": [
+    {
+     "q": "Le crew qui répond choisit librement sa forme de groupement.",
+     "r": "faute",
+     "e": "Il doit reprendre la même forme que le crew qui questionne."
+    }
+   ]
+  },
+  {
+   "nom": "46",
+   "questions": [
+    {
+     "q": "Quand deux crews sont à égalité sur un critère, le juge ne met aucune croix.",
+     "r": "faute",
+     "e": "Il met une croix sur la ligne du milieu : chaque équipe gagne 1 point."
+    }
+   ]
+  },
+  {
+   "nom": "47",
+   "questions": [
+    {
+     "q": "Dans la fiche, la lettre G désigne le crew de droite.",
+     "r": "faute",
+     "e": "G désigne le crew de gauche et D le crew de droite."
+    }
+   ]
+  },
+  {
+   "nom": "48",
+   "questions": [
+    {
+     "q": "Un crew peut être composé de 2 danseurs seulement.",
+     "r": "faute",
+     "e": "Un crew compte 4, 5 ou 6 danseurs."
+    }
+   ]
+  },
+  {
+   "nom": "49",
+   "questions": [
+    {
+     "q": "Le juge principal reporte ses points sur la fiche du juge pénalité.",
+     "r": "faute",
+     "e": "Il reporte les points des critères dans le dernier tableau de sa propre fiche."
+    }
+   ]
+  },
+  {
+   "nom": "50",
+   "questions": [
+    {
+     "q": "Il n'y a que 3 niveaux par critère : argent, or et diamant.",
+     "r": "faute",
+     "e": "Il y en a 4 : bronze, argent, or et diamant."
+    }
+   ]
+  }
+ ]
+}

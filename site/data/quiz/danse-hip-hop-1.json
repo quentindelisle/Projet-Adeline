@@ -1,0 +1,509 @@
+{
+ "id": "danse-hip-hop-1",
+ "titre": "Quiz Jeune Juge Niveau 2",
+ "sousTitre": "Niveau 2",
+ "entete": "",
+ "sport": "danse-hip-hop",
+ "themes": [
+  {
+   "nom": "1",
+   "questions": [
+    {
+     "q": "Le footwork est un marqueur du break debout.",
+     "r": "faute",
+     "e": "Le footwork est un marqueur du break au sol."
+    }
+   ]
+  },
+  {
+   "nom": "2",
+   "questions": [
+    {
+     "q": "Le bounce est un marqueur gestuel du locking.",
+     "r": "faute",
+     "e": "C'est un marqueur du hip hop freestyle."
+    }
+   ]
+  },
+  {
+   "nom": "3",
+   "questions": [
+    {
+     "q": "Un crew qui repasse sans attendre la réponse de son adversaire commet un non-respect de l'alternance.",
+     "r": "valable",
+     "e": "C'est la pénalité A."
+    }
+   ]
+  },
+  {
+   "nom": "4",
+   "questions": [
+    {
+     "q": "Sur le solo all style, une gestuelle non hip hop expose le danseur au niveau bronze en maîtrise technique.",
+     "r": "valable",
+     "e": "Il a la liberté du style hip hop mais ne peut pas sortir de la gestuelle hip hop."
+    }
+   ]
+  },
+  {
+   "nom": "5",
+   "questions": [
+    {
+     "q": "La règle d'originalité du passage reste un motif de pénalité en Établissement.",
+     "r": "faute",
+     "e": "Elle n'est plus un motif de pénalité."
+    }
+   ]
+  },
+  {
+   "nom": "6",
+   "questions": [
+    {
+     "q": "En Établissement, un passage où les styles imposés ne sont pas clairement identifiés vaut 2 points de pénalité.",
+     "r": "valable",
+     "e": "Le règlement prévoit 2 points de pénalités pour le crew dans ce cas."
+    }
+   ]
+  },
+  {
+   "nom": "7",
+   "questions": [
+    {
+     "q": "En Excellence, un style non respecté vaut 2 points de pénalité mais le crew garde ses points.",
+     "r": "faute",
+     "e": "Le crew a obligatoirement 0 point sur son passage."
+    }
+   ]
+  },
+  {
+   "nom": "8",
+   "questions": [
+    {
+     "q": "Le maximum de points sur les critères est de 24 en Établissement.",
+     "r": "faute",
+     "e": "Il est de 16 en Établissement et 24 en Excellence."
+    }
+   ]
+  },
+  {
+   "nom": "9",
+   "questions": [
+    {
+     "q": "Un seul pied qui dépasse une ligne entraîne la pénalité de lignes.",
+     "r": "faute",
+     "e": "Si seul un pied dépasse, il n'y a pas de pénalité."
+    }
+   ]
+  },
+  {
+   "nom": "10",
+   "questions": [
+    {
+     "q": "Dans un duo, si les deux danseurs n'ont pas le même niveau, on retient toujours le niveau le plus élevé.",
+     "r": "faute",
+     "e": "On fait une moyenne des niveaux."
+    }
+   ]
+  },
+  {
+   "nom": "11",
+   "questions": [
+    {
+     "q": "En Excellence, si les deux crews ne respectent pas le style du passage, le score du passage est 0 à 0.",
+     "r": "valable",
+     "e": "C'est la règle prévue pour ce cas."
+    }
+   ]
+  },
+  {
+   "nom": "12",
+   "questions": [
+    {
+     "q": "Le niveau diamant en combinaisons est possible sans aucune combinaison marquante.",
+     "r": "faute",
+     "e": "Au moins une combinaison marquante est obligatoire."
+    }
+   ]
+  },
+  {
+   "nom": "13",
+   "questions": [
+    {
+     "q": "Le crew qui questionne doit reprendre la forme de groupement du crew qui répond.",
+     "r": "faute",
+     "e": "C'est le crew qui répond qui reprend la forme du crew qui questionne."
+    }
+   ]
+  },
+  {
+   "nom": "14",
+   "questions": [
+    {
+     "q": "Le drapeau blanc s'agite entre 15 et 25 secondes.",
+     "r": "faute",
+     "e": "Il s'agite de 35 à 45 secondes."
+    }
+   ]
+  },
+  {
+   "nom": "15",
+   "questions": [
+    {
+     "q": "Si le renforcement d'entrée dure plus de 10 secondes, le juge chrono/drapeau lève les deux drapeaux en même temps.",
+     "r": "valable",
+     "e": "Les deux drapeaux signalent la pénalité d'entrée."
+    }
+   ]
+  },
+  {
+   "nom": "16",
+   "questions": [
+    {
+     "q": "Le waving et le tétris font partie du style popping.",
+     "r": "valable",
+     "e": "Le popping regroupe popping, waving, tétris et robot."
+    }
+   ]
+  },
+  {
+   "nom": "17",
+   "questions": [
+    {
+     "q": "Le waving n'appartient pas au style popping.",
+     "r": "faute",
+     "e": "Le waving fait partie du style popping."
+    }
+   ]
+  },
+  {
+   "nom": "18",
+   "questions": [
+    {
+     "q": "Un juge qui n'a pas encore le niveau départemental doit obligatoirement utiliser la fiche d'aide à la notation officielle détaillée.",
+     "r": "faute",
+     "e": "Pour lui, la fiche simplifiée est conseillée ; l'officielle est obligatoire pour les juges déjà départementaux."
+    }
+   ]
+  },
+  {
+   "nom": "19",
+   "questions": [
+    {
+     "q": "Les stomps sont un marqueur de la house.",
+     "r": "faute",
+     "e": "Les stomps sont un marqueur du krump."
+    }
+   ]
+  },
+  {
+   "nom": "20",
+   "questions": [
+    {
+     "q": "« La relation à un objet » n'est plus une combinaison identifiable par les juges.",
+     "r": "valable",
+     "e": "Son utilisation devenait excessive ; elle est retirée, comme le « miroir »."
+    }
+   ]
+  },
+  {
+   "nom": "21",
+   "questions": [
+    {
+     "q": "En Établissement, le passage 3 est du break debout et/ou au sol.",
+     "r": "valable",
+     "e": "P1 locking/popping, P2 hip hop/krump, P3 break, P4 house/waacking/voguing."
+    }
+   ]
+  },
+  {
+   "nom": "22",
+   "questions": [
+    {
+     "q": "En Excellence, le crew choisit librement l'ordre des styles.",
+     "r": "faute",
+     "e": "Les styles sont imposés dans l'ordre : locking, hip hop, popping, break, house, solo all style."
+    }
+   ]
+  },
+  {
+   "nom": "23",
+   "questions": [
+    {
+     "q": "En Établissement, un passage sans style imposé identifiable vaut 1 point de pénalité.",
+     "r": "faute",
+     "e": "Il vaut 2 points de pénalité."
+    }
+   ]
+  },
+  {
+   "nom": "24",
+   "questions": [
+    {
+     "q": "Le juge pénalité prévient les juges que le premier crew à ne pas respecter un passage exigé a perdu le battle.",
+     "r": "valable",
+     "e": "Le battle va jusqu'au bout, mais il l'annonce à la fin."
+    }
+   ]
+  },
+  {
+   "nom": "25",
+   "questions": [
+    {
+     "q": "En Établissement, les passages exigés sont 2 solos et 2 duos.",
+     "r": "faute",
+     "e": "Ce sont 1 solo, 1 duo et 2 crews complets."
+    }
+   ]
+  },
+  {
+   "nom": "26",
+   "questions": [
+    {
+     "q": "Pour attribuer le niveau diamant aux combinaisons, il faut au moins une combinaison marquante.",
+     "r": "valable",
+     "e": "C'est celle qui provoque un vrai « waouh » chez le juge."
+    }
+   ]
+  },
+  {
+   "nom": "27",
+   "questions": [
+    {
+     "q": "Dans le solo all style, le danseur doit obligatoirement danser du locking.",
+     "r": "faute",
+     "e": "Il a la liberté du choix du style de danse hip hop."
+    }
+   ]
+  },
+  {
+   "nom": "28",
+   "questions": [
+    {
+     "q": "Le juge entoure les lettres T, E, A pendant le passage pour noter les combinaisons.",
+     "r": "faute",
+     "e": "Il n'est plus nécessaire de noter les combinaisons pendant le passage."
+    }
+   ]
+  },
+  {
+   "nom": "29",
+   "questions": [
+    {
+     "q": "Si un seul pied d'un danseur dépasse la ligne, il n'y a pas de pénalité de lignes.",
+     "r": "valable",
+     "e": "Seuls les élèves qui dansent clairement au-delà d'une ligne sont pénalisés."
+    }
+   ]
+  },
+  {
+   "nom": "30",
+   "questions": [
+    {
+     "q": "Le bounce et le rocking sont les marqueurs du hip hop freestyle.",
+     "r": "valable",
+     "e": "Ce sont les deux marqueurs gestuels cités pour ce style."
+    }
+   ]
+  },
+  {
+   "nom": "31",
+   "questions": [
+    {
+     "q": "En Excellence, les styles s'enchaînent dans l'ordre : locking, hip hop, popping, break, house, solo all style.",
+     "r": "valable",
+     "e": "C'est l'ordre imposé par le règlement."
+    }
+   ]
+  },
+  {
+   "nom": "32",
+   "questions": [
+    {
+     "q": "Dans les battles UNSS, le waacking et le voguing sont placés dans la même catégorie.",
+     "r": "valable",
+     "e": "Ils ne sont pas différenciés."
+    }
+   ]
+  },
+  {
+   "nom": "33",
+   "questions": [
+    {
+     "q": "Seul le juge principal peut lever le drapeau rouge.",
+     "r": "faute",
+     "e": "Ce sont les juges chrono/drapeau qui lèvent les drapeaux."
+    }
+   ]
+  },
+  {
+   "nom": "34",
+   "questions": [
+    {
+     "q": "Les combinaisons réalisées derrière la ligne d'attente sont retenues.",
+     "r": "faute",
+     "e": "Seules celles réalisées sur l'espace de danse comptent."
+    }
+   ]
+  },
+  {
+   "nom": "35",
+   "questions": [
+    {
+     "q": "L'entrée d'un passage peut être renforcée pendant 20 secondes.",
+     "r": "faute",
+     "e": "Le renforcement est limité à 10 secondes."
+    }
+   ]
+  },
+  {
+   "nom": "36",
+   "questions": [
+    {
+     "q": "La house se danse de préférence sur des breakbeats.",
+     "r": "faute",
+     "e": "Sa musique de référence est la house, la house afro et l'électro."
+    }
+   ]
+  },
+  {
+   "nom": "37",
+   "questions": [
+    {
+     "q": "En musicalité, le niveau or correspond à des danseurs qui marquent clairement certains accents (temps 4 et/ou 8).",
+     "r": "valable",
+     "e": "Le niveau argent suit le tempo ; l'or marque les accents."
+    }
+   ]
+  },
+  {
+   "nom": "38",
+   "questions": [
+    {
+     "q": "Le renforcement de l'entrée d'un passage ne doit pas dépasser 10 secondes.",
+     "r": "valable",
+     "e": "Au-delà, c'est une pénalité liée à la règle des entrées."
+    }
+   ]
+  },
+  {
+   "nom": "39",
+   "questions": [
+    {
+     "q": "Seules comptent les combinaisons réalisées sur l'espace de danse, pas celles faites derrière la ligne d'attente.",
+     "r": "valable",
+     "e": "Le règlement le précise pour le critère combinaisons."
+    }
+   ]
+  },
+  {
+   "nom": "40",
+   "questions": [
+    {
+     "q": "Les stomps, chest-pop, arm swing et jabs sont des marqueurs du krump.",
+     "r": "valable",
+     "e": "Ce sont les marqueurs cités pour le krump."
+    }
+   ]
+  },
+  {
+   "nom": "41",
+   "questions": [
+    {
+     "q": "Le maximum de points sur les critères est de 16 en Établissement et de 24 en Excellence.",
+     "r": "valable",
+     "e": "4 passages × 4 points en Établissement ; 6 passages × 4 points en Excellence."
+    }
+   ]
+  },
+  {
+   "nom": "42",
+   "questions": [
+    {
+     "q": "Tourner le dos à son adversaire pendant la quasi-totalité de son passage est considéré comme irrespectueux.",
+     "r": "valable",
+     "e": "C'est un cas de figure de l'attitude irrespectueuse."
+    }
+   ]
+  },
+  {
+   "nom": "43",
+   "questions": [
+    {
+     "q": "En Excellence, le premier passage imposé est du break.",
+     "r": "faute",
+     "e": "Le premier passage est du locking."
+    }
+   ]
+  },
+  {
+   "nom": "44",
+   "questions": [
+    {
+     "q": "En Établissement, les passages exigés sont un solo, un duo et 2 crews complets.",
+     "r": "valable",
+     "e": "Ils sont à réaliser dans l'ordre choisi par le crew."
+    }
+   ]
+  },
+  {
+   "nom": "45",
+   "questions": [
+    {
+     "q": "En Établissement, un passage de break sans aucun break au sol pour l'ensemble des danseurs vaut 2 points de pénalité.",
+     "r": "valable",
+     "e": "Il faut au moins une fois du break au sol pour tous les danseurs du passage."
+    }
+   ]
+  },
+  {
+   "nom": "46",
+   "questions": [
+    {
+     "q": "Si le renforcement d'entrée dépasse 10 secondes, le juge chrono/drapeau lève uniquement le drapeau rouge.",
+     "r": "faute",
+     "e": "Il lève les deux drapeaux en même temps."
+    }
+   ]
+  },
+  {
+   "nom": "47",
+   "questions": [
+    {
+     "q": "Le « miroir » reste une combinaison que les juges doivent identifier.",
+     "r": "faute",
+     "e": "Il est retiré de la liste."
+    }
+   ]
+  },
+  {
+   "nom": "48",
+   "questions": [
+    {
+     "q": "En Excellence, un style imposé non respecté donne obligatoirement 0 point au crew sur son passage.",
+     "r": "valable",
+     "e": "Le crew est pénalisé et a obligatoirement 0 point sur son passage."
+    }
+   ]
+  },
+  {
+   "nom": "49",
+   "questions": [
+    {
+     "q": "Le jacking, le heel toe et les footworks sont des marqueurs de la house.",
+     "r": "valable",
+     "e": "La house repose sur le rebond (jacking), les heel toe et les footworks."
+    }
+   ]
+  },
+  {
+   "nom": "50",
+   "questions": [
+    {
+     "q": "En Excellence, les passages exigés sont 1 solo, 2 duos, 2 crews complets et 1 solo all style.",
+     "r": "valable",
+     "e": "Le solo all style est le dernier passage."
+    }
+   ]
+  }
+ ]
+}

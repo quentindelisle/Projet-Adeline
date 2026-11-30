@@ -1,7 +1,7 @@
 {
  "titre": "Formations Jeune Juge / Jeune Arbitre UNSS",
  "sousTitre": "Académie de Nantes",
- "maj": "2026-11-26",
+ "maj": "2026-11-30",
  "etapes": [
   {
    "cle": "decouvrir",
@@ -2801,7 +2801,38 @@
      "groupe": "Jeune DJ"
     }
    ],
-   "analyse": [],
+   "analyse": [
+    {
+     "titre": "Quiz Jeune Juge Niveau 1",
+     "type": "quiz",
+     "quiz": "danse-hip-hop-2"
+    },
+    {
+     "titre": "Quiz Jeune Juge Niveau 2",
+     "type": "quiz",
+     "quiz": "danse-hip-hop-1"
+    },
+    {
+     "titre": "Quiz Jeune Juge Niveau 3",
+     "type": "quiz",
+     "quiz": "danse-hip-hop-3"
+    },
+    {
+     "titre": "Quiz Jeune DJ Niveau 1",
+     "type": "quiz",
+     "quiz": "danse-hip-hop-4"
+    },
+    {
+     "titre": "Quiz Jeune DJ Niveau 2 ",
+     "type": "quiz",
+     "quiz": "danse-hip-hop-5"
+    },
+    {
+     "titre": "Quiz Jeune DJ Niveau 3",
+     "type": "quiz",
+     "quiz": "danse-hip-hop-6"
+    }
+   ],
    "construction": [],
    "certification": [],
    "icone": "assets/televerse/icone-danse-hip-hop-mwxj76ym.webp",

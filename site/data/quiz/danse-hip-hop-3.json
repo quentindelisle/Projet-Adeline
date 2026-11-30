@@ -1,0 +1,509 @@
+{
+ "id": "danse-hip-hop-3",
+ "titre": "Quiz Jeune Juge Niveau 3",
+ "sousTitre": "Niveau 3",
+ "entete": "",
+ "sport": "danse-hip-hop",
+ "themes": [
+  {
+   "nom": "1",
+   "questions": [
+    {
+     "q": "Pour la certification départementale, le juge est évalué uniquement sur le terrain, sans questionnaire.",
+     "r": "faute",
+     "e": "Elle s'évalue par un questionnaire sur la culture hip hop et la fiche de notation, et par vidéos ou en situation."
+    }
+   ]
+  },
+  {
+   "nom": "2",
+   "questions": [
+    {
+     "q": "Une équipe qui se retrouve à 3 danseurs sans remplacement poursuit la compétition mais perd chacun de ses battles.",
+     "r": "valable",
+     "e": "Elle est déclarée perdante de chacun de ses battles."
+    }
+   ]
+  },
+  {
+   "nom": "3",
+   "questions": [
+    {
+     "q": "Le danseur blessé remplacé devient juge principal.",
+     "r": "faute",
+     "e": "Il occupe la fonction de juge drapeau."
+    }
+   ]
+  },
+  {
+   "nom": "4",
+   "questions": [
+    {
+     "q": "Lors d'une entrée « ratée » où les danseurs rentrent puis ressortent, il n'y a pas de pénalité mais le chrono continue de défiler.",
+     "r": "valable",
+     "e": "C'est la règle du faux départ à l'entrée."
+    }
+   ]
+  },
+  {
+   "nom": "5",
+   "questions": [
+    {
+     "q": "En cas d'égalité de victoires en poule, le crew qui l'emporte est celui qui a totalisé le moins de voix de juges.",
+     "r": "faute",
+     "e": "Le crew qui l'emporte a totalisé le plus de voix de juges (3e critère)."
+    }
+   ]
+  },
+  {
+   "nom": "6",
+   "questions": [
+    {
+     "q": "À 10 secondes de renforcement, si l'équipe est en train de sortir sans arrêt, les deux drapeaux ne sont pas levés.",
+     "r": "valable",
+     "e": "La même tolérance s'applique à la règle des entrées."
+    }
+   ]
+  },
+  {
+   "nom": "7",
+   "questions": [
+    {
+     "q": "Un tirage au sort désigne le côté bleu ou rouge qui commence jusqu'aux quarts de finale, puis on fait tourner la bouteille pour les finales.",
+     "r": "valable",
+     "e": "Règle organisationnelle du championnat de France."
+    }
+   ]
+  },
+  {
+   "nom": "8",
+   "questions": [
+    {
+     "q": "Dans un duo où l'un récite sans énergie (argent) et l'autre danse avec beaucoup d'énergie (or), le niveau de présence peut être argent/or.",
+     "r": "valable",
+     "e": "On fait une moyenne des niveaux des danseurs."
+    }
+   ]
+  },
+  {
+   "nom": "9",
+   "questions": [
+    {
+     "q": "L'utilisation de talc ou d'eau sur la surface de danse est interdite.",
+     "r": "valable",
+     "e": "Toute substance pouvant rendre la surface glissante est interdite."
+    }
+   ]
+  },
+  {
+   "nom": "10",
+   "questions": [
+    {
+     "q": "Si les crews sont à égalité à la fin de toutes les additions, le juge laisse le battle sans vainqueur.",
+     "r": "faute",
+     "e": "Il donne un point bonus à son équipe coup de cœur."
+    }
+   ]
+  },
+  {
+   "nom": "11",
+   "questions": [
+    {
+     "q": "Quand les deux crews ne respectent pas le style imposé en Excellence, le crew de gauche gagne le passage.",
+     "r": "faute",
+     "e": "Le score est 0 à 0."
+    }
+   ]
+  },
+  {
+   "nom": "12",
+   "questions": [
+    {
+     "q": "Avec 3 danseurs, une équipe est éliminée de la compétition.",
+     "r": "faute",
+     "e": "Elle peut poursuivre mais est déclarée perdante de chacun de ses battles."
+    }
+   ]
+  },
+  {
+   "nom": "13",
+   "questions": [
+    {
+     "q": "Le jeune juge peut obtenir une certification internationale s'il officie à un championnat de France.",
+     "r": "faute",
+     "e": "Il doit être sélectionné pour un championnat du monde ISF."
+    }
+   ]
+  },
+  {
+   "nom": "14",
+   "questions": [
+    {
+     "q": "Un crew Excellence seul dans son académie est qualifié d'office sans aucun battle.",
+     "r": "faute",
+     "e": "Il entre en finale et doit battre le gagnant Établissement pour se qualifier."
+    }
+   ]
+  },
+  {
+   "nom": "15",
+   "questions": [
+    {
+     "q": "Le danseur blessé remplacé devient juge drapeau et ne peut pas prétendre à la certification nationale, sauf décision de la CMN.",
+     "r": "valable",
+     "e": "Cela permet à l'équipe de rester engagée."
+    }
+   ]
+  },
+  {
+   "nom": "16",
+   "questions": [
+    {
+     "q": "À 45 secondes, un crew qui sort sans arrêt reçoit quand même le drapeau rouge.",
+     "r": "faute",
+     "e": "Si le déplacement est continu, le drapeau rouge n'est pas levé."
+    }
+   ]
+  },
+  {
+   "nom": "17",
+   "questions": [
+    {
+     "q": "Un crew peut poursuivre la compétition avec un effectif réduit jusqu'à 4 danseurs.",
+     "r": "valable",
+     "e": "C'est la limite fixée par le règlement."
+    }
+   ]
+  },
+  {
+   "nom": "18",
+   "questions": [
+    {
+     "q": "La certification nationale additionne la théorie (sur 4 points) et la pratique (sur 16 points).",
+     "r": "valable",
+     "e": "Théorie : 1/4 de la note ; pratique : 3/4."
+    }
+   ]
+  },
+  {
+   "nom": "19",
+   "questions": [
+    {
+     "q": "Le tirage au sort du premier soir détermine le côté qui commence jusqu'aux finales incluses.",
+     "r": "faute",
+     "e": "Il vaut jusqu'aux quarts ; on fait tourner la bouteille pour les finales et petites finales."
+    }
+   ]
+  },
+  {
+   "nom": "20",
+   "questions": [
+    {
+     "q": "Les professeurs peuvent se tenir près de l'aire de battle pendant le passage de leur crew.",
+     "r": "faute",
+     "e": "Tous les professeurs et élèves hors juges et danseurs doivent rester assis du côté des spectateurs."
+    }
+   ]
+  },
+  {
+   "nom": "21",
+   "questions": [
+    {
+     "q": "Un jeune juge est certifié de niveau national à partir de 16/20.",
+     "r": "valable",
+     "e": "Seuil indiqué dans l'annexe 3 du livret."
+    }
+   ]
+  },
+  {
+   "nom": "22",
+   "questions": [
+    {
+     "q": "Le tournoi sport partagé suit le règlement de la catégorie Excellence.",
+     "r": "faute",
+     "e": "Il suit le règlement de la catégorie Établissement."
+    }
+   ]
+  },
+  {
+   "nom": "23",
+   "questions": [
+    {
+     "q": "En 2026-2027, le lycée n'a qu'une seule catégorie, basée sur la formule Équipe Établissement.",
+     "r": "valable",
+     "e": "Le collège garde deux catégories : Équipe Établissement et Excellence."
+    }
+   ]
+  },
+  {
+   "nom": "24",
+   "questions": [
+    {
+     "q": "Lors d'une entrée « ratée » (rentrer-ressortir), le crew reçoit une pénalité d'entrée.",
+     "r": "faute",
+     "e": "Il n'y a pas de pénalité mais le chrono défile."
+    }
+   ]
+  },
+  {
+   "nom": "25",
+   "questions": [
+    {
+     "q": "Un jeune juge est certifié national à partir de 12/20.",
+     "r": "faute",
+     "e": "Le seuil est de 16/20."
+    }
+   ]
+  },
+  {
+   "nom": "26",
+   "questions": [
+    {
+     "q": "Pour valider le niveau académique, un juge doit obtenir au moins 70 % de réussite.",
+     "r": "valable",
+     "e": "Pourcentage utilisé lors des rencontres académiques."
+    }
+   ]
+  },
+  {
+   "nom": "27",
+   "questions": [
+    {
+     "q": "À 45 secondes, un crew est en train de sortir de façon continue : le drapeau rouge n'est pas levé.",
+     "r": "valable",
+     "e": "Si le déplacement pour sortir est continu, sans arrêt, il n'y a pas de drapeau rouge."
+    }
+   ]
+  },
+  {
+   "nom": "28",
+   "questions": [
+    {
+     "q": "Il est préférable de ne pas demander de challenge le dernier jour à partir de la fin de matinée.",
+     "r": "valable",
+     "e": "Les membres de la CMN préparent les finales."
+    }
+   ]
+  },
+  {
+   "nom": "29",
+   "questions": [
+    {
+     "q": "Le tournoi sport partagé suit le règlement de la catégorie Établissement.",
+     "r": "valable",
+     "e": "C'est la règle générale pour ce tournoi."
+    }
+   ]
+  },
+  {
+   "nom": "30",
+   "questions": [
+    {
+     "q": "Pour espérer la certification nationale, un juge doit juger au moins 20 % du total des tours de battle.",
+     "r": "valable",
+     "e": "Condition rappelée dans l'annexe 3."
+    }
+   ]
+  },
+  {
+   "nom": "31",
+   "questions": [
+    {
+     "q": "Un crew aux combinaisons peu variées (argent) mais avec une combinaison qui fait « waouh » (diamant) obtient le niveau or.",
+     "r": "valable",
+     "e": "Moyenne du niveau diamant et du niveau argent."
+    }
+   ]
+  },
+  {
+   "nom": "32",
+   "questions": [
+    {
+     "q": "En cas d'égalité de victoires à l'issue des poules, le crew qui passe devant est celui dont le juge est le mieux classé.",
+     "r": "valable",
+     "e": "C'est le premier critère de départage."
+    }
+   ]
+  },
+  {
+   "nom": "33",
+   "questions": [
+    {
+     "q": "En cas de blessure ramenant l'effectif à 3 danseurs, le danseur blessé peut être remplacé par un jeune juge certifié niveau académique.",
+     "r": "valable",
+     "e": "À condition que le danseur blessé soit titulaire de la certification Jeune Juge académique."
+    }
+   ]
+  },
+  {
+   "nom": "34",
+   "questions": [
+    {
+     "q": "Une équipe sport partagé doit avoir un jeune juge certifié académique, non compétiteur.",
+     "r": "valable",
+     "e": "Il est obligatoire."
+    }
+   ]
+  },
+  {
+   "nom": "35",
+   "questions": [
+    {
+     "q": "Tout jeune juge peut remplacer un danseur blessé, quelle que soit sa certification.",
+     "r": "faute",
+     "e": "Il doit être certifié académique."
+    }
+   ]
+  },
+  {
+   "nom": "36",
+   "questions": [
+    {
+     "q": "Avoir le même vainqueur que le juge référent sur 60 % des battles correspond au niveau académique.",
+     "r": "faute",
+     "e": "60 % correspond au niveau départemental ; l'académique demande 70 %."
+    }
+   ]
+  },
+  {
+   "nom": "37",
+   "questions": [
+    {
+     "q": "Un jeune juge peut passer directement la certification nationale sans être certifié académique.",
+     "r": "faute",
+     "e": "Il doit être certifié académique, lui-même précédé de la certification départementale."
+    }
+   ]
+  },
+  {
+   "nom": "38",
+   "questions": [
+    {
+     "q": "S'il n'y a qu'un seul crew Excellence dans l'académie, il entre directement en finale et doit battre le gagnant Établissement dans la formule Établissement.",
+     "r": "valable",
+     "e": "C'est la règle prévue pour se qualifier."
+    }
+   ]
+  },
+  {
+   "nom": "39",
+   "questions": [
+    {
+     "q": "Juger 5 % des tours de battle suffit pour espérer la certification nationale.",
+     "r": "faute",
+     "e": "Il faut au moins 20 % du total des tours."
+    }
+   ]
+  },
+  {
+   "nom": "40",
+   "questions": [
+    {
+     "q": "En 2026-2027, le lycée propose deux catégories : Établissement et Excellence.",
+     "r": "faute",
+     "e": "Une seule catégorie en lycée, basée sur l'Établissement."
+    }
+   ]
+  },
+  {
+   "nom": "41",
+   "questions": [
+    {
+     "q": "Aux championnats de France, le jeune juge est évalué sur le rôle de juge principal uniquement.",
+     "r": "valable",
+     "e": "Les autres rôles ne sont pas évalués."
+    }
+   ]
+  },
+  {
+   "nom": "42",
+   "questions": [
+    {
+     "q": "Chaque professeur peut demander 3 « challenges » pendant le championnat.",
+     "r": "faute",
+     "e": "Il n'a droit qu'à un seul challenge."
+    }
+   ]
+  },
+  {
+   "nom": "43",
+   "questions": [
+    {
+     "q": "Le challenge permet de modifier le résultat d'un battle.",
+     "r": "faute",
+     "e": "Il sert à vérifier les fiches à des fins pédagogiques afin de comprendre le jugement."
+    }
+   ]
+  },
+  {
+   "nom": "44",
+   "questions": [
+    {
+     "q": "Une combinaison marquante est définie par un barème objectif de difficulté.",
+     "r": "faute",
+     "e": "C'est une décision personnelle dépendant de la sensibilité du juge."
+    }
+   ]
+  },
+  {
+   "nom": "45",
+   "questions": [
+    {
+     "q": "La certification nationale additionne la théorie sur 16 et la pratique sur 4.",
+     "r": "faute",
+     "e": "La théorie est sur 4 et la pratique sur 16."
+    }
+   ]
+  },
+  {
+   "nom": "46",
+   "questions": [
+    {
+     "q": "Une équipe sport partagé compte 4 compétiteurs dont 2 élèves valides et 2 élèves en situation de handicap.",
+     "r": "valable",
+     "e": "Le règlement précise aussi la mixité encouragée."
+    }
+   ]
+  },
+  {
+   "nom": "47",
+   "questions": [
+    {
+     "q": "Chaque professeur ne peut demander qu'un seul « challenge » durant toute la compétition.",
+     "r": "valable",
+     "e": "Il vérifie les fiches d'un battle à des fins pédagogiques."
+    }
+   ]
+  },
+  {
+   "nom": "48",
+   "questions": [
+    {
+     "q": "Quand un crew se situe sur deux niveaux pour un même critère, on retient toujours le niveau le plus haut.",
+     "r": "faute",
+     "e": "On fait une moyenne pour attribuer le niveau."
+    }
+   ]
+  },
+  {
+   "nom": "49",
+   "questions": [
+    {
+     "q": "Pour être éligible à la certification nationale, le juge doit avoir officié sur au moins 8 battles au cours de la compétition.",
+     "r": "valable",
+     "e": "Règle du règlement 2026-2027."
+    }
+   ]
+  },
+  {
+   "nom": "50",
+   "questions": [
+    {
+     "q": "Dans une équipe sport partagé, le jeune juge certifié est aussi compétiteur.",
+     "r": "faute",
+     "e": "Il est non compétiteur ; c'est le jeune coach qui est compétiteur et intégré à l'équipe."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,509 @@
+{
+ "id": "danse-hip-hop-4",
+ "titre": "Quiz Jeune DJ Niveau 1",
+ "sousTitre": "Quiz Danse hip-hop",
+ "entete": "",
+ "sport": "danse-hip-hop",
+ "themes": [
+  {
+   "nom": "1",
+   "questions": [
+    {
+     "q": "Le jeune DJ est au cœur des évènements de danse hip hop.",
+     "r": "valable",
+     "e": "Le livret indique que les jeunes DJ sont le cœur des évènements Danse Hip Hop."
+    }
+   ]
+  },
+  {
+   "nom": "2",
+   "questions": [
+    {
+     "q": "Pendant l'évènement, le son ne s'arrête jamais.",
+     "r": "valable",
+     "e": "Premier point du cahier des charges : le son ne s'arrête jamais."
+    }
+   ]
+  },
+  {
+   "nom": "3",
+   "questions": [
+    {
+     "q": "Le jeune DJ se présente au minimum 30 minutes avant le début des battles.",
+     "r": "valable",
+     "e": "Il s'installe et lance les musiques d'échauffement au moins 30 minutes avant."
+    }
+   ]
+  },
+  {
+   "nom": "4",
+   "questions": [
+    {
+     "q": "La playlist doit contenir au minimum 60 sons par style.",
+     "r": "valable",
+     "e": "Le livret demande une playlist d'au moins 60 sons par style."
+    }
+   ]
+  },
+  {
+   "nom": "5",
+   "questions": [
+    {
+     "q": "Le jeune DJ travaille en lien avec les MC de l'évènement.",
+     "r": "valable",
+     "e": "Il travaille activement avec les MC et l'équipe d'organisation."
+    }
+   ]
+  },
+  {
+   "nom": "6",
+   "questions": [
+    {
+     "q": "Pour le locking, on utilise de la funk ou de la disco.",
+     "r": "valable",
+     "e": "Locking et waacking : funk, disco."
+    }
+   ]
+  },
+  {
+   "nom": "7",
+   "questions": [
+    {
+     "q": "Pour la house, on utilise de la house.",
+     "r": "valable",
+     "e": "Le cahier des charges associe la house à la musique house."
+    }
+   ]
+  },
+  {
+   "nom": "8",
+   "questions": [
+    {
+     "q": "Pour le breakdance, on utilise des breakbeats.",
+     "r": "valable",
+     "e": "Breakdance : breakbeats."
+    }
+   ]
+  },
+  {
+   "nom": "9",
+   "questions": [
+    {
+     "q": "On recommande des sons ayant un BPM minimum de 96.",
+     "r": "valable",
+     "e": "Ce BPM permet aux passages des crews de correspondre aux temps limites."
+    }
+   ]
+  },
+  {
+   "nom": "10",
+   "questions": [
+    {
+     "q": "Le jeune DJ pose des points Cue avant le championnat.",
+     "r": "valable",
+     "e": "Avant le championnat, il pose ses points Cue et sélectionne ses boucles."
+    }
+   ]
+  },
+  {
+   "nom": "11",
+   "questions": [
+    {
+     "q": "Le jeune DJ prépare les musiques d'entrée des battles.",
+     "r": "valable",
+     "e": "Il prépare les musiques d'ambiance : entrées de battle, présentation des équipes, soirées, cérémonies."
+    }
+   ]
+  },
+  {
+   "nom": "12",
+   "questions": [
+    {
+     "q": "Fondu, filtre et cut sont des transitions simples du niveau départemental.",
+     "r": "valable",
+     "e": "Le niveau départemental demande de maîtriser deux techniques de transition simples (fondu, filtre, cut)."
+    }
+   ]
+  },
+  {
+   "nom": "13",
+   "questions": [
+    {
+     "q": "Les sons doivent avoir une qualité suffisante pour une sonorisation de grands espaces.",
+     "r": "valable",
+     "e": "Le livret exige une qualité suffisante pour un bon rendu en grands espaces."
+    }
+   ]
+  },
+  {
+   "nom": "14",
+   "questions": [
+    {
+     "q": "À son arrivée, le jeune DJ lance des musiques d'échauffement.",
+     "r": "valable",
+     "e": "Il s'installe et lance les musiques d'échauffement avant les battles."
+    }
+   ]
+  },
+  {
+   "nom": "15",
+   "questions": [
+    {
+     "q": "Le déroulé des battles est communiqué au plus tard 2 semaines avant le championnat.",
+     "r": "valable",
+     "e": "Il sert à se répartir les battles entre les jeunes DJ."
+    }
+   ]
+  },
+  {
+   "nom": "16",
+   "questions": [
+    {
+     "q": "Les jeunes DJ se répartissent les battles entre eux.",
+     "r": "valable",
+     "e": "La répartition se fait à l'aide du déroulé communiqué."
+    }
+   ]
+  },
+  {
+   "nom": "17",
+   "questions": [
+    {
+     "q": "Dans les boucles, il faut éviter les intros et nappes de plus de 1x8.",
+     "r": "valable",
+     "e": "C'est une consigne de qualité du mix et du travail artistique."
+    }
+   ]
+  },
+  {
+   "nom": "18",
+   "questions": [
+    {
+     "q": "Le mix doit être continu : les boucles s'enchaînent sans saut dans le son.",
+     "r": "valable",
+     "e": "Le livret demande de s'assurer que le mix soit continu."
+    }
+   ]
+  },
+  {
+   "nom": "19",
+   "questions": [
+    {
+     "q": "Le jeune DJ prépare aussi les musiques des cérémonies.",
+     "r": "valable",
+     "e": "Les cérémonies font partie des musiques d'ambiance à préparer."
+    }
+   ]
+  },
+  {
+   "nom": "20",
+   "questions": [
+    {
+     "q": "Pour le hip hop, le boom-bap fait partie des sons adaptés.",
+     "r": "valable",
+     "e": "Hip hop : New Jack, Boom-Bap, Hip Hop New School (battle beats)."
+    }
+   ]
+  },
+  {
+   "nom": "21",
+   "questions": [
+    {
+     "q": "Pour le popping, on choisit des sons avec des caisses claires très percutantes.",
+     "r": "valable",
+     "e": "Popping : electro-funk, modern funk, P-Funk, avec des caisses claires très percutantes."
+    }
+   ]
+  },
+  {
+   "nom": "22",
+   "questions": [
+    {
+     "q": "James Brown fait partie des classiques cités dans la liste funk/disco.",
+     "r": "valable",
+     "e": "Il figure dans les classiques de l'annexe 2."
+    }
+   ]
+  },
+  {
+   "nom": "23",
+   "questions": [
+    {
+     "q": "Un passage de crew dure au maximum 45 secondes.",
+     "r": "valable",
+     "e": "C'est la durée maximale de chaque passage, d'où l'intérêt d'un BPM suffisant."
+    }
+   ]
+  },
+  {
+   "nom": "24",
+   "questions": [
+    {
+     "q": "Le jeune DJ reste connecté à ce qui se passe sur les aires de battle.",
+     "r": "valable",
+     "e": "Il mixe en restant connecté aux MC et aux aires de battle."
+    }
+   ]
+  },
+  {
+   "nom": "25",
+   "questions": [
+    {
+     "q": "Au niveau départemental, le DJ sait réaliser une boucle simple de 8 temps.",
+     "r": "valable",
+     "e": "Il repart sur le 1 sans discontinuité."
+    }
+   ]
+  },
+  {
+   "nom": "26",
+   "questions": [
+    {
+     "q": "Entre deux battles, le son peut s'arrêter plusieurs minutes.",
+     "r": "faute",
+     "e": "Le son ne s'arrête jamais : ambiance et sons de passage s'enchaînent sans interruption."
+    }
+   ]
+  },
+  {
+   "nom": "27",
+   "questions": [
+    {
+     "q": "Le jeune DJ doit arriver 5 minutes avant le premier battle.",
+     "r": "faute",
+     "e": "Il doit se présenter au minimum 30 minutes avant."
+    }
+   ]
+  },
+  {
+   "nom": "28",
+   "questions": [
+    {
+     "q": "La playlist doit contenir au minimum 10 sons par style.",
+     "r": "faute",
+     "e": "Le minimum est de 60 sons par style."
+    }
+   ]
+  },
+  {
+   "nom": "29",
+   "questions": [
+    {
+     "q": "On recommande des sons ayant un BPM maximum de 96.",
+     "r": "faute",
+     "e": "Le BPM de 96 est un minimum recommandé."
+    }
+   ]
+  },
+  {
+   "nom": "30",
+   "questions": [
+    {
+     "q": "Pour la house, on utilise des breakbeats.",
+     "r": "faute",
+     "e": "Les breakbeats sont associés au breakdance ; la house se mixe avec de la house."
+    }
+   ]
+  },
+  {
+   "nom": "31",
+   "questions": [
+    {
+     "q": "Pour le breakdance, on utilise surtout de la house.",
+     "r": "faute",
+     "e": "Le breakdance se mixe sur des breakbeats."
+    }
+   ]
+  },
+  {
+   "nom": "32",
+   "questions": [
+    {
+     "q": "Le jeune DJ travaille seul, sans aucun lien avec les MC.",
+     "r": "faute",
+     "e": "Il travaille activement avec les MC et l'équipe d'organisation."
+    }
+   ]
+  },
+  {
+   "nom": "33",
+   "questions": [
+    {
+     "q": "Un MP3 de très basse qualité suffit pour une grande salle.",
+     "r": "faute",
+     "e": "Les sons doivent être de qualité suffisante (MP3 HD, FLAC ou AICC)."
+    }
+   ]
+  },
+  {
+   "nom": "34",
+   "questions": [
+    {
+     "q": "Le déroulé est communiqué le jour même du championnat.",
+     "r": "faute",
+     "e": "Il est communiqué au plus tard 2 semaines avant."
+    }
+   ]
+  },
+  {
+   "nom": "35",
+   "questions": [
+    {
+     "q": "Il est recommandé de garder de longues intros et nappes de plus de 1x8.",
+     "r": "faute",
+     "e": "Il faut au contraire les éviter."
+    }
+   ]
+  },
+  {
+   "nom": "36",
+   "questions": [
+    {
+     "q": "Pour le popping, on utilise des sons de house.",
+     "r": "faute",
+     "e": "Popping : electro-funk, modern funk, P-Funk."
+    }
+   ]
+  },
+  {
+   "nom": "37",
+   "questions": [
+    {
+     "q": "Le DJ choisit ses sons pour avantager l'équipe de son choix.",
+     "r": "faute",
+     "e": "Son travail artistique reste indépendant pour garantir l'équité de l'évènement."
+    }
+   ]
+  },
+  {
+   "nom": "38",
+   "questions": [
+    {
+     "q": "Les boucles peuvent s'enchaîner avec des sauts dans le son.",
+     "r": "faute",
+     "e": "Les boucles doivent s'enchaîner sans saut dans le son."
+    }
+   ]
+  },
+  {
+   "nom": "39",
+   "questions": [
+    {
+     "q": "Une boucle simple de 8 temps est attendue seulement au niveau national.",
+     "r": "faute",
+     "e": "Elle est attendue dès le niveau départemental."
+    }
+   ]
+  },
+  {
+   "nom": "40",
+   "questions": [
+    {
+     "q": "Fondu, filtre et cut sont des transitions complexes du niveau national.",
+     "r": "faute",
+     "e": "Ce sont des transitions simples du niveau départemental."
+    }
+   ]
+  },
+  {
+   "nom": "41",
+   "questions": [
+    {
+     "q": "Le jeune DJ n'a pas à préparer de musiques pour les soirées et les cérémonies.",
+     "r": "faute",
+     "e": "Cela fait partie des musiques d'ambiance à préparer avant le championnat."
+    }
+   ]
+  },
+  {
+   "nom": "42",
+   "questions": [
+    {
+     "q": "Les points Cue se posent uniquement pendant le battle, jamais avant.",
+     "r": "faute",
+     "e": "Le DJ pose ses points Cue avant le championnat."
+    }
+   ]
+  },
+  {
+   "nom": "43",
+   "questions": [
+    {
+     "q": "Un passage de crew peut durer 2 minutes.",
+     "r": "faute",
+     "e": "Le passage dure 45 secondes maximum."
+    }
+   ]
+  },
+  {
+   "nom": "44",
+   "questions": [
+    {
+     "q": "Les battles se répartissent entre DJ sans déroulé, le jour même.",
+     "r": "faute",
+     "e": "Le déroulé communiqué à l'avance sert à se répartir les battles."
+    }
+   ]
+  },
+  {
+   "nom": "45",
+   "questions": [
+    {
+     "q": "Pour le locking, on utilise de la house.",
+     "r": "faute",
+     "e": "Locking : funk, disco."
+    }
+   ]
+  },
+  {
+   "nom": "46",
+   "questions": [
+    {
+     "q": "Pour le hip hop, on utilise exclusivement de la house.",
+     "r": "faute",
+     "e": "Hip hop : New Jack, Boom-Bap, Hip Hop New School."
+    }
+   ]
+  },
+  {
+   "nom": "47",
+   "questions": [
+    {
+     "q": "Le DJ n'a pas à tenir compte des MC pour le niveau sonore.",
+     "r": "faute",
+     "e": "Il se coordonne avec les MC pour gérer le niveau sonore et le rythme."
+    }
+   ]
+  },
+  {
+   "nom": "48",
+   "questions": [
+    {
+     "q": "Les tests de qualité des sons sont déconseillés avant le championnat.",
+     "r": "faute",
+     "e": "Les tests de qualité sont conseillés en amont."
+    }
+   ]
+  },
+  {
+   "nom": "49",
+   "questions": [
+    {
+     "q": "Prince est cité dans la liste des artistes de break.",
+     "r": "faute",
+     "e": "Prince figure dans les classiques funk/disco."
+    }
+   ]
+  },
+  {
+   "nom": "50",
+   "questions": [
+    {
+     "q": "Le jeune DJ n'a aucune responsabilité sur le rythme de l'évènement.",
+     "r": "faute",
+     "e": "Leur responsabilité est grande : rythme, animation et artistique."
+    }
+   ]
+  }
+ ]
+}

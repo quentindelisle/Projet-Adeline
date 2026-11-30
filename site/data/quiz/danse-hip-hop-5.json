@@ -1,0 +1,509 @@
+{
+ "id": "danse-hip-hop-5",
+ "titre": "Quiz Jeune DJ Niveau 2 ",
+ "sousTitre": "Quiz Danse hip-hop",
+ "entete": "",
+ "sport": "danse-hip-hop",
+ "themes": [
+  {
+   "nom": "1",
+   "questions": [
+    {
+     "q": "Poser des Cue sur les temps forts d'un son est attendu au niveau académique.",
+     "r": "valable",
+     "e": "Niveau académique, musicalité : repérer les temps forts et poser des Cue dessus."
+    }
+   ]
+  },
+  {
+   "nom": "2",
+   "questions": [
+    {
+     "q": "Installer et désinstaller son matériel en autonomie et en sécurité est attendu au niveau académique.",
+     "r": "valable",
+     "e": "C'est une compétence technique du niveau académique."
+    }
+   ]
+  },
+  {
+   "nom": "3",
+   "questions": [
+    {
+     "q": "Préparer ses sons rapidement (3 minutes) avant de mixer est attendu au niveau académique.",
+     "r": "valable",
+     "e": "Il s'agit de savoir organiser ses playlists et préparer ses sons en 3 minutes."
+    }
+   ]
+  },
+  {
+   "nom": "4",
+   "questions": [
+    {
+     "q": "La « ceinture de sécurité » fait partie des compétences du niveau départemental.",
+     "r": "valable",
+     "e": "Technique, niveau départemental."
+    }
+   ]
+  },
+  {
+   "nom": "5",
+   "questions": [
+    {
+     "q": "La ceinture de sécurité inclut de toujours identifier le deck actif.",
+     "r": "valable",
+     "e": "Elle comprend le repère de fin de son, les filtres et faders neutres, et l'identification du deck actif."
+    }
+   ]
+  },
+  {
+   "nom": "6",
+   "questions": [
+    {
+     "q": "Au niveau départemental, on reconnaît les styles musicaux associés aux principaux styles de danse.",
+     "r": "valable",
+     "e": "Connaissances musicales et culturelles, niveau départemental."
+    }
+   ]
+  },
+  {
+   "nom": "7",
+   "questions": [
+    {
+     "q": "Savoir identifier des sons propices aux battles dans chaque style est attendu au niveau académique.",
+     "r": "valable",
+     "e": "Connaissances musicales et culturelles, niveau académique."
+    }
+   ]
+  },
+  {
+   "nom": "8",
+   "questions": [
+    {
+     "q": "Au niveau départemental, le DJ sait écouter le MC et répondre à ses annonces et demandes.",
+     "r": "valable",
+     "e": "Animation, niveau départemental."
+    }
+   ]
+  },
+  {
+   "nom": "9",
+   "questions": [
+    {
+     "q": "Anticiper ce qui se passe dans le battle et les consignes du MC est attendu au niveau académique.",
+     "r": "valable",
+     "e": "Animation, niveau académique."
+    }
+   ]
+  },
+  {
+   "nom": "10",
+   "questions": [
+    {
+     "q": "Au niveau national, le DJ ajoute sa touche personnelle sans perturber le battle.",
+     "r": "valable",
+     "e": "Drops, effets, réactions aux MC : en renforçant le battle, pas en le perturbant."
+    }
+   ]
+  },
+  {
+   "nom": "11",
+   "questions": [
+    {
+     "q": "Au niveau national, le DJ maîtrise au moins une technique de transition complexe.",
+     "r": "valable",
+     "e": "Stems, scratch, extensions ou aller-retour."
+    }
+   ]
+  },
+  {
+   "nom": "12",
+   "questions": [
+    {
+     "q": "Maîtriser l'usage des boucles automatiques est attendu au niveau national.",
+     "r": "valable",
+     "e": "Technique, niveau national."
+    }
+   ]
+  },
+  {
+   "nom": "13",
+   "questions": [
+    {
+     "q": "Digger des sons à partir d'une liste d'artistes est attendu au niveau national.",
+     "r": "valable",
+     "e": "Il en propose pour un battle selon ses goûts et le format du battle."
+    }
+   ]
+  },
+  {
+   "nom": "14",
+   "questions": [
+    {
+     "q": "Pour le popping, on utilise de l'electro-funk, du modern funk ou du P-Funk.",
+     "r": "valable",
+     "e": "Ce sont les sons indiqués dans le cahier des charges."
+    }
+   ]
+  },
+  {
+   "nom": "15",
+   "questions": [
+    {
+     "q": "En battle Établissement, le 3e passage impose du break : le DJ prévoit des breakbeats.",
+     "r": "valable",
+     "e": "Le passage 3 est du break debout et/ou au sol ; breakdance : breakbeats."
+    }
+   ]
+  },
+  {
+   "nom": "16",
+   "questions": [
+    {
+     "q": "Pour le waacking, on utilise de la funk ou de la disco.",
+     "r": "valable",
+     "e": "Locking et waacking : funk, disco."
+    }
+   ]
+  },
+  {
+   "nom": "17",
+   "questions": [
+    {
+     "q": "Hip Hop New School correspond aux « battle beats ».",
+     "r": "valable",
+     "e": "Le livret associe New School et battle beats."
+    }
+   ]
+  },
+  {
+   "nom": "18",
+   "questions": [
+    {
+     "q": "Les nappes longues (plus de 1x8) sont à éviter dans les boucles.",
+     "r": "valable",
+     "e": "Elles nuisent à la qualité du mix."
+    }
+   ]
+  },
+  {
+   "nom": "19",
+   "questions": [
+    {
+     "q": "Un BPM d'au moins 96 aide les passages des crews à correspondre aux temps limites.",
+     "r": "valable",
+     "e": "C'est la raison donnée de la recommandation."
+    }
+   ]
+  },
+  {
+   "nom": "20",
+   "questions": [
+    {
+     "q": "Kool and the Gang figure parmi les classiques funk/disco de l'annexe 2.",
+     "r": "valable",
+     "e": "Il est cité avec Earth Wind and Fire, Prince, The Meters."
+    }
+   ]
+  },
+  {
+   "nom": "21",
+   "questions": [
+    {
+     "q": "Timmy Regisford figure dans la liste des artistes house.",
+     "r": "valable",
+     "e": "Il est cité dans la colonne House."
+    }
+   ]
+  },
+  {
+   "nom": "22",
+   "questions": [
+    {
+     "q": "Nobunaga figure dans la liste des artistes de break.",
+     "r": "valable",
+     "e": "Il est cité dans la colonne Break."
+    }
+   ]
+  },
+  {
+   "nom": "23",
+   "questions": [
+    {
+     "q": "Mofak figure dans la liste des artistes de popping (electro-funk).",
+     "r": "valable",
+     "e": "Il est cité dans la colonne Popping."
+    }
+   ]
+  },
+  {
+   "nom": "24",
+   "questions": [
+    {
+     "q": "Le DJ prépare des musiques de soirée en lien avec les organisateurs.",
+     "r": "valable",
+     "e": "Cela fait partie de la préparation avant le championnat."
+    }
+   ]
+  },
+  {
+   "nom": "25",
+   "questions": [
+    {
+     "q": "Le travail artistique du DJ reste indépendant afin de garantir l'équité de l'évènement.",
+     "r": "valable",
+     "e": "C'est écrit dans le préambule du livret."
+    }
+   ]
+  },
+  {
+   "nom": "26",
+   "questions": [
+    {
+     "q": "Poser des Cue sur les temps forts est attendu dès le niveau départemental.",
+     "r": "faute",
+     "e": "Cette compétence est attendue au niveau académique."
+    }
+   ]
+  },
+  {
+   "nom": "27",
+   "questions": [
+    {
+     "q": "La « ceinture de sécurité » est une compétence du niveau national.",
+     "r": "faute",
+     "e": "Elle est attendue dès le niveau départemental."
+    }
+   ]
+  },
+  {
+   "nom": "28",
+   "questions": [
+    {
+     "q": "Le scratch fait partie des transitions simples du niveau départemental.",
+     "r": "faute",
+     "e": "Le scratch est une transition complexe du niveau national."
+    }
+   ]
+  },
+  {
+   "nom": "29",
+   "questions": [
+    {
+     "q": "Préparer ses sons en 3 minutes est attendu au niveau départemental.",
+     "r": "faute",
+     "e": "C'est une compétence du niveau académique."
+    }
+   ]
+  },
+  {
+   "nom": "30",
+   "questions": [
+    {
+     "q": "Installer et désinstaller son matériel en autonomie n'est attendu qu'au niveau national.",
+     "r": "faute",
+     "e": "Elle est attendue dès le niveau académique."
+    }
+   ]
+  },
+  {
+   "nom": "31",
+   "questions": [
+    {
+     "q": "Les boucles automatiques sont attendues au niveau départemental.",
+     "r": "faute",
+     "e": "Elles relèvent du niveau national."
+    }
+   ]
+  },
+  {
+   "nom": "32",
+   "questions": [
+    {
+     "q": "Digger des sons à partir d'une liste d'artistes est attendu au niveau départemental.",
+     "r": "faute",
+     "e": "Cette compétence relève du niveau national."
+    }
+   ]
+  },
+  {
+   "nom": "33",
+   "questions": [
+    {
+     "q": "Au niveau national, le DJ doit éviter toute réaction aux MC.",
+     "r": "faute",
+     "e": "Les réactions aux MC font partie de la touche personnelle attendue, sans perturber le battle."
+    }
+   ]
+  },
+  {
+   "nom": "34",
+   "questions": [
+    {
+     "q": "Une touche personnelle qui perturbe le battle est valorisée au niveau national.",
+     "r": "faute",
+     "e": "Elle doit renforcer le battle, pas le perturber."
+    }
+   ]
+  },
+  {
+   "nom": "35",
+   "questions": [
+    {
+     "q": "Pour la house, on utilise de la funk et de la disco.",
+     "r": "faute",
+     "e": "La house se mixe avec de la house."
+    }
+   ]
+  },
+  {
+   "nom": "36",
+   "questions": [
+    {
+     "q": "Pour le popping, les sons de référence sont ceux de la house.",
+     "r": "faute",
+     "e": "Popping : electro-funk, modern funk, P-Funk."
+    }
+   ]
+  },
+  {
+   "nom": "37",
+   "questions": [
+    {
+     "q": "Le boom-bap et le New Jack sont des sons de breakdance.",
+     "r": "faute",
+     "e": "Ils correspondent au hip hop ; le breakdance utilise des breakbeats."
+    }
+   ]
+  },
+  {
+   "nom": "38",
+   "questions": [
+    {
+     "q": "Il est conseillé de choisir des boucles avec de longues intros pour monter l'ambiance.",
+     "r": "faute",
+     "e": "Il faut éviter les intros et nappes de plus de 1x8."
+    }
+   ]
+  },
+  {
+   "nom": "39",
+   "questions": [
+    {
+     "q": "Le déroulé est communiqué au plus tard 24 heures avant le championnat.",
+     "r": "faute",
+     "e": "Il est communiqué au plus tard 2 semaines avant."
+    }
+   ]
+  },
+  {
+   "nom": "40",
+   "questions": [
+    {
+     "q": "Les musiques d'échauffement sont lancées par les MC, pas par le DJ.",
+     "r": "faute",
+     "e": "C'est le DJ qui les lance en s'installant 30 minutes avant."
+    }
+   ]
+  },
+  {
+   "nom": "41",
+   "questions": [
+    {
+     "q": "La playlist demandée est de 60 sons au total, tous styles confondus.",
+     "r": "faute",
+     "e": "Le minimum est de 60 sons par style."
+    }
+   ]
+  },
+  {
+   "nom": "42",
+   "questions": [
+    {
+     "q": "James Brown est cité parmi les DJ actuels de funk/disco.",
+     "r": "faute",
+     "e": "Il est cité parmi les classiques."
+    }
+   ]
+  },
+  {
+   "nom": "43",
+   "questions": [
+    {
+     "q": "DJ AKE est cité comme artiste de house.",
+     "r": "faute",
+     "e": "Il est cité parmi les DJ actuels funk/disco."
+    }
+   ]
+  },
+  {
+   "nom": "44",
+   "questions": [
+    {
+     "q": "Dabeull est cité dans la liste des artistes de break.",
+     "r": "faute",
+     "e": "Il est cité dans la colonne popping."
+    }
+   ]
+  },
+  {
+   "nom": "45",
+   "questions": [
+    {
+     "q": "Michael on the beat est cité dans la liste des artistes de house.",
+     "r": "faute",
+     "e": "Il est cité dans la colonne Hip Hop."
+    }
+   ]
+  },
+  {
+   "nom": "46",
+   "questions": [
+    {
+     "q": "Le DJ n'a pas à rester connecté au MC : il mixe seul.",
+     "r": "faute",
+     "e": "Il mixe en restant connecté aux MC."
+    }
+   ]
+  },
+  {
+   "nom": "47",
+   "questions": [
+    {
+     "q": "Une transition musicale réussie au niveau académique laisse entendre nettement deux musiques séparées.",
+     "r": "faute",
+     "e": "Les deux musiques doivent sembler être une seule, ou presque."
+    }
+   ]
+  },
+  {
+   "nom": "48",
+   "questions": [
+    {
+     "q": "Au niveau départemental, il n'est pas demandé de connaître le rôle du DJ en battle.",
+     "r": "faute",
+     "e": "Il faut connaître son rôle et sa connexion aux danseurs et au MC."
+    }
+   ]
+  },
+  {
+   "nom": "49",
+   "questions": [
+    {
+     "q": "Le format FLAC n'est pas accepté pour les sons.",
+     "r": "faute",
+     "e": "Le livret cite MP3 HD, FLAC ou AICC."
+    }
+   ]
+  },
+  {
+   "nom": "50",
+   "questions": [
+    {
+     "q": "Le BPM minimum de 96 est une obligation sanctionnée par une pénalité.",
+     "r": "faute",
+     "e": "Le livret parle d'une recommandation, sans pénalité."
+    }
+   ]
+  }
+ ]
+}
